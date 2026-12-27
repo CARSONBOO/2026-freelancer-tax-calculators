@@ -6,6 +6,8 @@ Nothing you type is uploaded or saved. The offline copies in this repository con
 
 **Live versions:** [five-buck-shop.pages.dev](https://five-buck-shop.pages.dev/)
 
+**[Browse all 12 free 2026 calculators, downloads & offline demos in one place](https://five-buck-shop.pages.dev/free-2026-tax-calculators/)**
+
 ## The calculators
 
 | Calculator | What it does | Live page | Offline file |
